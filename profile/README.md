@@ -6,7 +6,7 @@ We invite healthcare institutions, software vendors and independent developers t
 
 ## Scope
 
-Sungano would not operate a production exchange broker, maintain a clinical data repository or process live patient data.
+Sungano focuses on developing and maintaining common participation rules, shared specifications and open-source tools for trusted clinical information exchange in Zimbabwe. We do not operate a production exchange broker, maintain a clinical data repository or process live patient data.
 
 ## Current status
 
